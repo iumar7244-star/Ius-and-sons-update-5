@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IUS AND SONS — School Sign In</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header><div class="brand"><img src="logo.svg" alt="logo"><div><h1>IUS AND SONS</h1><p>School Results Management System</p></div></div></header>
+<main style="max-width:420px">
+<section>
+  <div class="tabs"><button id="tabLogin" class="tab active">Sign In</button><button id="tabRegister" class="tab">Register School</button></div>
+
+  <div id="loginForm">
+    <h2>School Sign In</h2>
+    <label>Email<input id="loginEmail" type="email"></label>
+    <label>Password<input id="loginPassword" type="password"></label>
+    <button id="loginBtn">Sign In</button>
+    <p id="loginMsg" class="msg"></p>
+  </div>
+
+  <div id="registerForm" style="display:none">
+    <h2>Register Your School</h2>
+    <label>School Name<input id="regSchool"></label>
+    <label>Location<input id="regLocation"></label>
+    <label>Your Full Name<input id="regName"></label>
+    <label>Email<input id="regEmail" type="email"></label>
+    <label>Password (min 6 characters)<input id="regPassword" type="password"></label>
+    <button id="registerBtn">Create School Account</button>
+    <p id="registerMsg" class="msg"></p>
+  </div>
+</section>
+</main>
+<script src="config.js"></script>
+<script src="auth.js"></script>
+</body></html>
